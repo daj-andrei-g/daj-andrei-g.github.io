@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Portfolio of Daj Andrei G. Bernardino, BSIT student at New Era University with an interest in cybersecurity. Final project for Information Assurance and Security 1.">
+  <title>Daj Andrei G. Bernardino | Cybersecurity Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top">daj@portfolio:~$</a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#concepts">IAS Concepts</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#labs">Labs</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Information Assurance and Security 1 &middot; Final Project</p>
+        <h1>Daj Andrei G. Bernardino</h1>
+        <p class="lead">BSIT student focused on cybersecurity, building skills toward the HTB CPTS certification.</p>
+        <p class="meta">3BSIT-5 &middot; New Era University &middot; CIT312-18 / ITL312-18</p>
+        <p class="actions">
+          <a class="btn" href="#projects">View projects</a>
+          <a class="btn ghost" href="#contact">Contact</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <h2><span class="idx">01</span> About</h2>
+        <p>I'm a BSIT student at New Era University with an interest in cybersecurity. I'm working toward the HTB CPTS certification and building my skills with Kali Linux.</p>
+      </div>
+    </section>
+
+    <section id="concepts">
+      <div class="wrap">
+        <h2><span class="idx">02</span> IAS Concepts</h2>
+        <p class="note">Core ideas from the course, explained simply. The examples are general illustrations, not descriptions of my own experience.</p>
+        <div class="grid two">
+          <article class="card">
+            <h3>CIA Triad</h3>
+            <p>The three core goals of information security: <strong>Confidentiality</strong> (only authorized people can read data), <strong>Integrity</strong> (data is not altered improperly) and <strong>Availability</strong> (systems and data are usable when needed).</p>
+            <p class="example"><span>Example</span> An online bank encrypts connections (confidentiality), detects tampered transactions (integrity) and keeps backup servers running (availability).</p>
+          </article>
+          <article class="card">
+            <h3>Authentication and Access Control</h3>
+            <p><strong>Authentication</strong> proves who you are (password, one-time code, fingerprint). <strong>Authorization</strong> decides what you may do afterward. Least privilege means giving each user only the access they need.</p>
+            <p class="example"><span>Example</span> A company login requires a password plus an authenticator app code. Once in, an employee can open their own payslip but not other staff records.</p>
+          </article>
+          <article class="card">
+            <h3>Risk Management</h3>
+            <p>Identify assets, threats and vulnerabilities, estimate likelihood and impact, then choose a response: reduce, transfer, avoid or accept the risk. It is repeated over time as things change.</p>
+            <p class="example"><span>Example</span> A clinic finds its patient database is exposed to phishing. It trains staff and enables multi-factor login to reduce the risk, and buys cyber insurance to transfer part of it.</p>
+          </article>
+          <article class="card">
+            <h3>Cryptography Basics</h3>
+            <p><strong>Symmetric</strong> encryption uses one shared key (fast, e.g. AES). <strong>Asymmetric</strong> encryption uses a public/private key pair (e.g. RSA). <strong>Hashing</strong> turns data into a fixed fingerprint that cannot be reversed, useful for integrity checks and password storage.</p>
+            <p class="example"><span>Example</span> HTTPS uses asymmetric cryptography to set up a session, then symmetric encryption for the data. A downloaded file's published hash lets you confirm it was not modified.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <h2><span class="idx">03</span> Projects</h2>
+        <div class="stack">
+          <article class="card">
+            <div class="head">
+              <h3>Personal Knowledge System</h3>
+              <span class="tag done">IAS1 midterm</span>
+            </div>
+            <p>A set of Markdown course notes created for the IAS1 midterm.</p>
+          </article>
+
+          <article class="card">
+            <div class="head">
+              <h3>This Portfolio</h3>
+              <span class="tag done">Live</span>
+            </div>
+            <p>A static site (HTML, CSS and JavaScript only, no frameworks or build step) deployed publicly on GitHub Pages. Security measures implemented in the code:</p>
+            <ul>
+              <li>Content Security Policy meta tag that blocks resources by default, allows only same-origin scripts, styles and images, and blocks script-initiated connections and form submissions.</li>
+              <li>No inline scripts or inline styles; all code lives in separate files.</li>
+              <li>No third-party scripts, fonts, trackers or external resources.</li>
+              <li>External links use <code>rel="noopener noreferrer"</code>.</li>
+              <li>The site's code uses no forms, cookies or browser storage. The hosting provider may still log visits.</li>
+              <li>No secrets, phone number or home address in the code.</li>
+            </ul>
+          </article>
+
+          <article class="card planned">
+            <div class="head">
+              <h3>HoneySIEM</h3>
+              <span class="tag planned-tag">Early stage</span>
+            </div>
+            <p>A planned honeypot-based threat intelligence collector and mini-SIEM with machine learning anomaly detection. I have generated starter code, but no features are working yet.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="labs">
+      <div class="wrap">
+        <h2><span class="idx">04</span> Labs and Learning</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Learning path</h3>
+            <ul>
+              <li>HTB Academy</li>
+              <li>OverTheWire Bandit</li>
+              <li>TryHackMe Pre-Security</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Goal</h3>
+            <p>HTB CPTS (Certified Penetration Testing Specialist): in progress, not yet certified.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <h2><span class="idx">05</span> Skills</h2>
+        <ul class="chips">
+          <li>Kali Linux</li>
+          <li>Git</li>
+          <li>Basic shell scripting</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2><span class="idx">06</span> Contact</h2>
+        <ul class="contact">
+          <li><span>Email</span> <a href="mailto:daj.andrei.gonzalvo@gmail.com">daj.andrei.gonzalvo@gmail.com</a></li>
+          <li><span>GitHub</span> <a href="https://github.com/daj-andrei-g" target="_blank" rel="noopener noreferrer">github.com/daj-andrei-g</a></li>
+          <li><span>LinkedIn</span> <a href="https://www.linkedin.com/in/bernardino-daj-andrei-g-undefined-a9134037a/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; <span id="year">2026</span> Daj Andrei G. Bernardino &middot; Information Assurance and Security 1, New Era University</p>
+    </div>
+  </footer>
+</body>
+</html>
